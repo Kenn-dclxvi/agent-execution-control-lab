@@ -1,0 +1,30 @@
+{
+  "models": {
+    "gpt-6.3-astra": {
+      "long_context": {
+        "cache_read": 0.8,
+        "cache_write_1h": null,
+        "cache_write_5m": null,
+        "cache_write_unsplit": null,
+        "output": 60.0,
+        "uncached_input": 16.0
+      },
+      "standard": {
+        "cache_read": 0.4,
+        "cache_write_1h": null,
+        "cache_write_5m": null,
+        "cache_write_unsplit": null,
+        "output": 40.0,
+        "uncached_input": 8.0
+      }
+    }
+  },
+  "notes": [
+    "標準API単価を適用。1リクエストの入力が272,000トークンを超える場合は、その全体に長文単価を適用する。",
+    "Codexが報告する未キャッシュ入力、キャッシュ読み取り、出力を換算する。キャッシュ書き込みは計測されない。"
+  ],
+  "revision": "api-standard-2026-12-12",
+  "schema_version": "the-caption-prompt.price-table/v1",
+  "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+  "unit": "USD per 1M tokens"
+}
