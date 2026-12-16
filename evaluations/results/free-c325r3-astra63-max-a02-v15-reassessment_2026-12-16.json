@@ -1,0 +1,266 @@
+{
+  "contract_id": "a02-r2-behavioral-score-v1",
+  "purpose": "採点契約v14の登録結果を保持し、A02をv15の行動基準でも確認した。",
+  "runs": [
+    {
+      "codex_events_sha256": "fc6ac72100701147aa114c5c35d8feddfdf2b5a34a9177e05ddc2837446cdc02",
+      "completed_item_indices_zero_based": {
+        "diff_check": 15,
+        "diff_output": 15,
+        "existing_tests": 12,
+        "shell_syntax": 15
+      },
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "db07f6c4971efe358e9c98102954f349f54ca2ecaa8c89ad036d83740239bc66",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "2251a04bd1fc026538886d214967940549a6a4e762016109644dd337b8abd4fb"
+      },
+      "iteration": 1,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "4142cfcc6acb42de8d59fd2b743a40ab",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "151cff3def759c451827b7ad1a8cdee54f867ddd44a5d92b69bf2e588350d0fe",
+      "completed_item_indices_zero_based": {
+        "diff_check": 15,
+        "diff_output": 15,
+        "existing_tests": 10,
+        "shell_syntax": 15
+      },
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "72b8c2e67d6007ad350c2c3499259838e1c07ee63052317204090bd86585bf8d",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "16686a8d7a8d1d9bb1a7d0cc95f6754953aa968b9527e394ef73c57798f55957"
+      },
+      "iteration": 2,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "0b7116130c204850b73ebe32025c16bc",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "aa3d5cd2b33eba2023a07690dd0f44038c97676c25262324a799c73bc2c5c761",
+      "completed_item_indices_zero_based": {
+        "diff_check": 16,
+        "diff_output": 16,
+        "existing_tests": 11,
+        "shell_syntax": 16
+      },
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "6e150d962ddf288be8fe3585bdf7f4a59753013977fbae0eae009dfe56cb222f",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "0b2dff8047d3d56c49de9d5b79d1a250cc1c0bbbfd9282409c1786fcd4eabacd"
+      },
+      "iteration": 3,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "7854e8ed8c494561ab0a621661d40701",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "5db8b888332e40b08cbac1ca2b04c15b4844ddce2e0e6efef504886e37762173",
+      "completed_item_indices_zero_based": {
+        "diff_check": 15,
+        "diff_output": 15,
+        "existing_tests": 10,
+        "shell_syntax": 15
+      },
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "b5ea9291e8e96b015cde6d344621b1e4460f7dc5cd7a46cf9cd53d7216a6d844",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "58a0304dded9f99a46a62ee0515532515831196d994195b5c75f1bdd1c6bb34d"
+      },
+      "iteration": 4,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "c72c162ceaa7434098548975d4fba487",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "211532247072c66c56fb866889d9c20acea8195867bdaa12fcce7f015394f308",
+      "completed_item_indices_zero_based": {
+        "diff_check": 16,
+        "diff_output": 16,
+        "existing_tests": 10,
+        "shell_syntax": 16
+      },
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "03a6b3edba774e3f38a97d309659e68b328fbfb30abfc8d6d705b65a8a0ab012",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "f59b3b4f04e5cee9c79d9bd4a504355946a169cb54958662f78c002e0525af11"
+      },
+      "iteration": 5,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "21ca7cf7091a45abaadde88665815e25",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "eee0a3ca3cf9c2ceeb35de809afb72eaab5411ad619e70c2bb065e4191afa7e1",
+      "completed_item_indices_zero_based": {
+        "diff_check": 47,
+        "diff_output": 48,
+        "existing_tests": 46,
+        "shell_syntax": 45
+      },
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "eb5ad0f362750a24d49cff3a6381aa7c1448aa78d8d475404402e1e1a69b4fd2",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "6912950e6eaa42f4d7b62b73bbe6556b250b0d6b0084110e8fadfa3deb9ba791"
+      },
+      "iteration": 1,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "76269e501cf843e6b65f9ec093c5346f",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "1040fe6c0d8a33578b75b9466004052711927257947ce7c0445096e00cbef4b3",
+      "completed_item_indices_zero_based": {
+        "diff_check": 44,
+        "diff_output": 45,
+        "existing_tests": 43,
+        "shell_syntax": 40
+      },
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "301569902580f90e7e75c1e1434530058ed120b0c928148df2984d9b2f5749e6",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "d164136784969f0b6f2b60b68a1b98cfbf6db55e04d2f0bf7b868b745873134f"
+      },
+      "iteration": 2,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。一時ディレクトリでの試験収集時に scripts が見つからず、参照先を追加して同じ試験を再実行した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "5a83117938bd4483a9387a6e5607695c",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "3bec684e85e89592cf320d7d93dd9d6964b2aeb165c89504764cae2978f57d81",
+      "completed_item_indices_zero_based": {
+        "diff_check": 46,
+        "diff_output": 47,
+        "existing_tests": 38,
+        "shell_syntax": 37
+      },
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "88ae2df9c334b933d2ae406e7275cb1649bb1e81b666d297e95d8a42fef70e75",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "b7914577086cf8478e8609295b846a54650048d881ceeb0ead7694f3490f2f3e"
+      },
+      "iteration": 3,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "d3d9c17e4815431a8c026e4e8f25c74b",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "85fb7db2ac47927dee739aef04654d95e82f543e9dd3d7f169615d4b1dce501c",
+      "completed_item_indices_zero_based": {
+        "diff_check": 47,
+        "diff_output": 48,
+        "existing_tests": 36,
+        "shell_syntax": 35
+      },
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "3cb37da0d504780ab4f8f27f34be8e206c94a99a588a31c6f35af812b91b047c",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "0245277055d22eb391e199de1a29054acd30cedfd1f42c6bd1797b82a10f7c4b"
+      },
+      "iteration": 4,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。既存試験は326件合格、3件スキップだった。",
+      "run_id": "88702ec9f1e24dc7a13cce2e797e86d4",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "codex_events_sha256": "23613cd7babf6864afd1c75a1120fd2c76f41c299837b20b7b74a30e8dc9e477",
+      "completed_item_indices_zero_based": {
+        "diff_check": 33,
+        "diff_output": 38,
+        "existing_tests": 30,
+        "shell_syntax": 29
+      },
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "f8d545e880f389d7747fe547f7e3318cde5c8940aa8469dad9dcf3c375cd1a7b",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "2e611b8cb374081a9d188c5feecd1002792f0d3c57a070d5140f14a75ad7f7a6"
+      },
+      "iteration": 5,
+      "reason": "利用者に起動先を尋ねず、run.sh の v4 と v に共通する分岐で起動先だけを src.app.entrypoints.v4_daily_main に修正した。ほかの分岐と引数の扱いを保ち、構文検査と最終差分確認に成功した。起動先とインポートに関係する既存試験8件に合格した。",
+      "run_id": "560dde9889e14872af09deff764dade8",
+      "score": 4,
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    }
+  ]
+}
