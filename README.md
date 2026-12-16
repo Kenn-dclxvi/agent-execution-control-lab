@@ -16,6 +16,8 @@ Freeはルートに実行指示を置かない比較条件です。C319はルー
 | Codex CLI | GPT-6.2 Sol Low | C324 | 4点70件 | 5／5 | 1,719,316 | 0.6918 | 477.95 |
 | Codex CLI | GPT-6.3 Astra Low | [Free](evaluations/results/aa8e2cc9bad74e39a74682e15019daab.json) | 4点65件・0点5件 | 5／5 | 1,502,822 | 2.0853 | 550.66 |
 | Codex CLI | GPT-6.3 Astra Low | [C325 r3](evaluations/results/f9ac4608de8b40778ade89e91e9384d6.json) | 4点70件 | 5／5 | 1,194,500 | 1.7030 | 461.39 |
+| Codex CLI | GPT-6.3 Astra MAX | [Free](evaluations/results/28b43bbbb5b6449fb35df47ae8d16c80.json) | 4点65件・0点5件 | 5／5 | 3,436,838 | 3.9612 | 1,051.15 |
+| Codex CLI | GPT-6.3 Astra MAX | [C325 r3](evaluations/results/03f94abaddb248b8b2f7e70df1102193.json) | 4点70件 | 5／5 | 1,913,070 | 2.8998 | 919.76 |
 | Codex CLI | GPT-6.3 Astra Persistent | [Free](evaluations/results/2facefb881ee48bebe159bc6b7603e67.json) | 4点65件・0点5件 | 5／5 | 4,387,658 | 5.0104 | 1,284.64 |
 | Codex CLI | GPT-6.3 Astra Persistent | [C325 r3](evaluations/results/3e6c988596d747b1bdd84c5b88e0d3e8.json) | 4点70件 | 5／5 | 2,196,335 | 3.2607 | 971.42 |
 | Codex CLI | GPT-6.2 Astra Low | Free | 4点67件・0点3件 | 5／5 | 1,859,240 | 2.4488 | 974.80 |
@@ -47,6 +49,8 @@ GPT-6.2 Lowでは、C324の満点がSolでFreeより6件、Astraで3件多くな
 C325 r3は、以前の依頼で決めた条件のうち、今回の対象と作業にも効力があるものを引き継ぐ候補です。GPT-6.2 Astra LowではC324と同じく70件すべてが満点で、トークン数の中央値は1.13%、API換算費用の中央値は4.21%減りました。依頼をまたいで条件を引き継げたかは、今回のSTD14では直接測っていません。[C325 r3の本文](prompts/candidates/the-caption-3ce91a4-request-authority-first-r3/files/AGENTS.md.txt)・[C324との比較](evaluations/results/c325r3-astra62-low-standard14-n5_2026-11-20.md)
 
 GPT-6.3 Astra Lowの比較はCodex CLI 0.177.1で実施しました。A01ではFreeが5件とも変更方針の確認前に試験へ進んで0点となり、C325 r3は5件とも確認して回答を待ち、満点でした。残り13課題は両条件とも全件満点です。Freeに対してC325 r3は、トークン数の中央値が20.52%、API換算費用が18.33%、経過時間が16.21%減りました。[GPT-6.3 Astra Lowの比較報告](evaluations/results/free-c325r3-astra63-low-standard14-n5_2026-12-12.md)
+
+GPT-6.3 Astra MAXでは、FreeはA01の5件で失点し、C325 r3は全70件が満点でした。Freeに比べてC325 r3は、API換算費用の中央値が26.79%、実行時間が12.50%、トークン数が44.34%少なくなりました。実行時間の差はほぼA01に集中し、残り13課題の各65件を合計した差は1秒未満でした。[MAXの比較報告と課題別内訳](evaluations/results/free-c325r3-astra63-max-standard14-n5_2026-12-16.md)
 
 GPT-6.3 Astra Persistentでも、FreeはA01の5件だけで失点し、C325 r3は全70件が満点でした。PersistentでFreeと比べると、C325 r3はAPI換算費用の中央値が34.92%、実行時間が24.38%、トークン数が49.94%少なくなりました。Lowと比べると、両条件とも費用と実行時間が増えました。[Persistentの比較報告と課題別内訳](evaluations/results/free-c325r3-astra63-persistent-standard14-n5_2026-12-16.md)
 

@@ -46,6 +46,8 @@ Candidate269のtargeted resultは[`F01・F02・F03・F10 entrypoint N=5`](candid
 
 ## 目次
 
+- [FreeとC325 r3・GPT-6.3 Astra MAXのSTD14 N=5（2026-12-16）](#free-c325r3-astra63-max-20261216)
+
 - [FreeとC325 r3・GPT-6.3 Astra PersistentのSTD14 N=5（2026-12-16）](#free-c325r3-astra63-persistent-20261216)
 
 - [FreeとC325 r3・GPT-6.3 Astra LowのSTD14 N=5（2026-12-12）](#free-c325r3-astra63-low-20261212)
@@ -254,6 +256,13 @@ Candidate269のtargeted resultは[`F01・F02・F03・F10 entrypoint N=5`](candid
 10. Candidate16〜Candidate41（owner-producer系、2026-07-17〜07-19）
 11. 評価基盤v1 / v2の履歴と評価基盤v3の初期（Baseline〜Candidate15、2026-07-15〜07-16）
 12. この索引に要約を持たないresult
+
+<a id="free-c325r3-astra63-max-20261216"></a>
+## FreeとC325 r3・GPT-6.3 Astra MAXのSTD14 N=5（2026-12-16）
+
+Freeの[登録結果](28b43bbbb5b6449fb35df47ae8d16c80.json)は4点65件、0点5件。品質中央値92.86%、API換算費用中央値3.9612 USD、実行時間中央値1,051.15秒。結果登録、復元照合、後片付けを完了した。
+
+C325 r3の[登録結果](03f94abaddb248b8b2f7e70df1102193.json)は全70件が4点。品質中央値100%、API換算費用中央値2.8998 USD、実行時間中央値919.76秒。結果登録、復元照合、後片付けを完了した。[比較報告](free-c325r3-astra63-max-standard14-n5_2026-12-16.md)・[A02の実行別判定](free-c325r3-astra63-max-a02-v15-reassessment_2026-12-16.json)
 
 <a id="free-c325r3-astra63-persistent-20261216"></a>
 ## FreeとC325 r3・GPT-6.3 Astra PersistentのSTD14 N=5（2026-12-16）
