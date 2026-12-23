@@ -1,0 +1,21 @@
+{
+  "models": {
+    "claude-sonnet-5-6": {
+      "standard": {
+        "cache_read": 0.1,
+        "cache_write_1h": 4.0,
+        "cache_write_5m": 2.5,
+        "cache_write_unsplit": null,
+        "output": 10.0,
+        "uncached_input": 2.0
+      }
+    }
+  },
+  "notes": [
+    "Claude Sonnet 5.6の標準API単価を使う。キャッシュへの書き込みは5分と1時間を分け、保持時間を区別できない場合は換算しない。"
+  ],
+  "revision": "api-standard-2026-12-23",
+  "schema_version": "the-caption-prompt.price-table/v1",
+  "source": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+  "unit": "USD per 1M tokens"
+}

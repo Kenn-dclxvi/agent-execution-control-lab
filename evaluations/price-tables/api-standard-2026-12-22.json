@@ -1,0 +1,21 @@
+{
+  "models": {
+    "claude-opus-5-6": {
+      "standard": {
+        "cache_read": 0.2,
+        "cache_write_1h": 8.0,
+        "cache_write_5m": 5.0,
+        "cache_write_unsplit": null,
+        "output": 20.0,
+        "uncached_input": 4.0
+      }
+    }
+  },
+  "notes": [
+    "Claude Opus 5.6の標準API単価を使う。キャッシュへの書き込みは5分と1時間を分け、保持時間を区別できない場合は換算しない。"
+  ],
+  "revision": "api-standard-2026-12-22",
+  "schema_version": "the-caption-prompt.price-table/v1",
+  "source": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+  "unit": "USD per 1M tokens"
+}
