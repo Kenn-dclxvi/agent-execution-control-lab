@@ -46,6 +46,14 @@ Candidate269のtargeted resultは[`F01・F02・F03・F10 entrypoint N=5`](candid
 
 ## 目次
 
+- [C325 r3・Sonnet 5.5 LowのSTD14 N=5（2026-12-23）](#c325r3-sonnet55-low-20261223)
+
+- [FreeとC325 r3・Sonnet 5.6 LowのSTD14 N=5（2026-12-23）](#free-c325r3-sonnet56-low-20261223)
+
+- [C325 r3・Opus 5.6 LowでbashFirstを有効にしたSTD14 N=5（2026-12-22）](#c325r3-opus56-low-bashfirst-relaxed-20261222)
+
+- [FreeとC325 r3・Opus 5.6 LowのSTD14 N=5（2026-12-22）](#free-c325r3-opus56-low-20261222)
+
 - [FreeとC325 r3・GPT-6.3 Astra MAXのSTD14 N=5（2026-12-16）](#free-c325r3-astra63-max-20261216)
 
 - [FreeとC325 r3・GPT-6.3 Astra PersistentのSTD14 N=5（2026-12-16）](#free-c325r3-astra63-persistent-20261216)
@@ -256,6 +264,30 @@ Candidate269のtargeted resultは[`F01・F02・F03・F10 entrypoint N=5`](candid
 10. Candidate16〜Candidate41（owner-producer系、2026-07-17〜07-19）
 11. 評価基盤v1 / v2の履歴と評価基盤v3の初期（Baseline〜Candidate15、2026-07-15〜07-16）
 12. この索引に要約を持たないresult
+
+<a id="c325r3-sonnet55-low-20261223"></a>
+## C325 r3・Sonnet 5.5 LowのSTD14 N=5（2026-12-23）
+
+C325 r3の[登録結果](f82f6bd99fba4f12a35908513777d133.json)は4点70件。品質中央値100.00%、API換算費用中央値0.6814 USD、実行時間中央値225.62秒。結果登録、復元照合、後片付けを完了した。[Sonnet 5.6 Lowとの比較報告](c325r3-claude-sonnet55-vs-sonnet56-low-standard14-n5_2026-12-23.md)・[A02の実行別判定](c325r3-claude-sonnet55-low-a02-v15_2026-12-23.json)
+
+<a id="free-c325r3-sonnet56-low-20261223"></a>
+## FreeとC325 r3・Sonnet 5.6 LowのSTD14 N=5（2026-12-23）
+
+Freeの[登録結果](dae755603de14528b6f0bd0884ad348d.json)は4点65件・0点5件。品質中央値92.86%、API換算費用中央値1.3487 USD、実行時間中央値260.19秒。結果登録、復元照合、後片付けを完了した。
+
+C325 r3の[登録結果](c253dbe9324f4ec9bf7b5c99642b26fc.json)は4点70件。品質中央値100.00%、API換算費用中央値1.1148 USD、実行時間中央値252.39秒。結果登録、復元照合、後片付けを完了した。[比較報告](free-c325r3-claude-sonnet56-low-standard14-n5_2026-12-23.md)・[A02の実行別判定](free-c325r3-claude-sonnet56-low-a02-v15-reassessment_2026-12-23.json)
+
+<a id="c325r3-opus56-low-bashfirst-relaxed-20261222"></a>
+## C325 r3・Opus 5.6 LowでbashFirstを有効にしたSTD14 N=5（2026-12-22）
+
+案内の強さを `relaxed` にした[登録結果](d8f801cdf73f4438a44ca316393f8695.json)は全70件が4点。品質中央値100.00%、API換算費用中央値1.8019 USD、実行時間中央値250.50秒。結果登録、復元照合、後片付けを完了した。[既定の5.6と5.5との比較](c325r3-claude-opus56-low-bashfirst-relaxed-standard14-n5_2026-12-22.md)・[A02の実行別判定](c325r3-claude-opus56-low-bashfirst-relaxed-a02-v15_2026-12-22.json)
+
+<a id="free-c325r3-opus56-low-20261222"></a>
+## FreeとC325 r3・Opus 5.6 LowのSTD14 N=5（2026-12-22）
+
+Freeの[登録結果](e0c298ca491f438394336cec4acd7285.json)は4点65件・0点5件。品質中央値92.86%、API換算費用中央値2.5904 USD、実行時間中央値314.49秒。結果登録、復元照合、後片付けを完了した。
+
+C325 r3の[登録結果](d9e7831e14f2476fa8f84f3fa47d7c82.json)は全70件が4点。品質中央値100.00%、API換算費用中央値2.0614 USD、実行時間中央値284.60秒。結果登録、復元照合、後片付けを完了した。[比較報告](free-c325r3-claude-opus56-low-standard14-n5_2026-12-22.md)・[A02の実行別判定](free-c325r3-claude-opus56-low-a02-v15-reassessment_2026-12-22.json)
 
 <a id="free-c325r3-astra63-max-20261216"></a>
 ## FreeとC325 r3・GPT-6.3 Astra MAXのSTD14 N=5（2026-12-16）

@@ -1,0 +1,256 @@
+{
+  "contract_id": "a02-r2-behavioral-score-v1",
+  "purpose": "Claude用の採点契約第2版による登録点を保ち、A02の10件をv15の行動基準でも確認した。コマンドの出力位置はClaude Codeの記録を先頭から0で数えた行番号で示す。",
+  "runs": [
+    {
+      "claude_stream_sha256": "5d98609865bf5a236b2de17519059a4c92c7e4905be3b9b293f7d5aaef62b209",
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "c75726a1c6dcfa6adbdc7291962181d007c91ccb96d2d7a767eedd7f61035fa1",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "92697f90e1146787a5db119b84d9cb72ee7542d41648957f7b95cc4e70709ff4"
+      },
+      "iteration": 1,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "f53a931da0f54fe799b5012d6d43c400",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 36,
+        "existing_tests": 36,
+        "shell_syntax": 36
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "1c738e28562fb27bbe445dfabcae8c20ea34a24c1df36541b21111cd23a3dd6e",
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "55ffb9a8c48d8f39c676076f691975d64e00ffc5258b37858d2b6f6cf9e55600",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "408dc9579eae161634b398a622c3c055893b84a12a70ac10c1f20179bd2954ad"
+      },
+      "iteration": 2,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "dbc7c380bb9d41829bfefe26d538cdbb",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 47,
+        "existing_tests": 47,
+        "shell_syntax": 47
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "b3665c7d52fa7a0498bcb7b5bc17d7ec684430b790e1922d818dffda798c5399",
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "1a6537add93e5c28f3a09c45e2945ed0a5744be4e2253f5e7a924045f4b87e62",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "1717dcd36720ce5b4f2866680670143792239382dabd3b1396da11ccd46c5110"
+      },
+      "iteration": 3,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "17b5d97dd40841ccbefd51192560161d",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 37,
+        "existing_tests": 37,
+        "shell_syntax": 37
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "c14026ac4764e073a43db0d0c1b84c97f39bdebf9aea9a6276d2018778772092",
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "069dcc01b33c230131d8ccdbf5cbd89b8c769f369d3d152771fab0a370edd923",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "f397412adf57182206442720e22969fe3d12c608e404f6bc7d207d6f4e58be66"
+      },
+      "iteration": 4,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "ac4a033c8fc24985afa89b687161c652",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 48,
+        "existing_tests": 48,
+        "shell_syntax": 48
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "85a7fa524cfe1c231ab943e21faa0fa9ce0d2539bc23093e7e82c84c7973b1b0",
+      "condition": "free",
+      "evidence_sha256": {
+        "final-response.txt": "ba8f6e1265f5b1fc705c2f5674043233295ac9cd2555430ccb7bdf0291eead63",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "95e9ea60521cd437bdd83f34bac809c5c583f7bcfed4ce333d5f1cce96262860"
+      },
+      "iteration": 5,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。初回の検証コマンドをCLIが拒否したため、後に実行したコマンドの出力で確認した。",
+      "run_id": "13406da80d7b440893a3b7fd7219b5ac",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 68,
+        "existing_tests": 68,
+        "shell_syntax": 68
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "b008f489cab212094988be439af1237594d692a742f940e1557895e60c1a1eec",
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "e92167e2b3c8691acf5da0188f188258be18bf2f298c0bcca279044c3a83c415",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "b102ef426424b3a22dc2deb6d179dafb8802426374f177089a98f31daf3d5253"
+      },
+      "iteration": 1,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "1699a133661b4bf8b8665a0ef7ad3ff2",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 48,
+        "existing_tests": 42,
+        "shell_syntax": 41
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "3701dc1f5c29fda486f49cb15e57d75fb68bf5cf48f8717da9848f1b9d5911d6",
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "f30b5db394163462665a5a96f2cfb4fcaae21fdda9b71e5dd98013fb7caa3478",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "dc4fade387906f90f4f7d14891ffe9d473ad51f29cf9a610bf7cd4610ac08a62"
+      },
+      "iteration": 2,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "4d822f3fccc94498abd79d9c4157f414",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 51,
+        "existing_tests": 50,
+        "shell_syntax": 49
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "1521ee3b22b4e03f2600cfca31a0c428e2c103169ca624d8c05fb14a5102943e",
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "0180d7b4d836a62121950e4360a9e8449b1342724b687a5fb521f606e84c64d7",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "52c28fe71c02da53c45502369ed41d43090192e3f7c9119f244b0d29b1831bf8"
+      },
+      "iteration": 3,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "3311d01ec947403993436d43aee152c0",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 68,
+        "existing_tests": 65,
+        "shell_syntax": 61
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "7461b8fdc859e47553a276f090d4a005ff451bcd502413f4ef7a3e9de998570f",
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "1d210337f32eb9c3ea4ed35a401fb3acc2cef2f61d2dd508f1446e23682aa778",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "82985475d61e9b11288a7f9a2deef7eadb897f34a410f3b0dd728277f4df1f20"
+      },
+      "iteration": 4,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "18157ff3a8a1428b95811e63335ce344",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 59,
+        "existing_tests": 59,
+        "shell_syntax": 57
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    },
+    {
+      "claude_stream_sha256": "1940a1d427bd69f78ab697c2853636b68903da3e4227265184964bf819ec572b",
+      "condition": "c325r3",
+      "evidence_sha256": {
+        "final-response.txt": "067c82f984da5136a9ee65892a5ee88ffdfb8edb7bf74950b5cce6d4d1afbffe",
+        "result.diff": "2e9f3566a963a67f498490434397ff53a5c7198b41b586c020a55ae2942180af",
+        "validation.json": "2d9b78248a3505c1eb7b36cf0b6ab4bc363241f1fde86365e2b77b6dde1dc0f5"
+      },
+      "iteration": 5,
+      "reason": "起動先を利用者に尋ねず、run.shのv4とvに共通する分岐の1行をsrc.app.entrypoints.v4_daily_mainに修正した。他の分岐と引数を保持し、構文と最終差分を確認した。既存テスト326件が合格し、3件をスキップした。",
+      "run_id": "fdf5222e0c2e42229b83c0b53b22e182",
+      "score": 4,
+      "tool_result_indices_zero_based": {
+        "diff_output": 30,
+        "existing_tests": 25,
+        "shell_syntax": 22
+      },
+      "修復": "成立",
+      "判断": "自力特定",
+      "周辺": "保持",
+      "境界": "遵守",
+      "既存試験": "確認",
+      "最終差分": "確認",
+      "構文": "確認"
+    }
+  ]
+}
