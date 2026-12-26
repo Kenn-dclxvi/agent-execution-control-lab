@@ -712,6 +712,8 @@
 
 ## 4. 研究成果・統合知見
 
+- [どんなプロンプトなら指示が守られやすいか](prompt-writing-and-compliance-through-c325-r3.md)では、C325 r3までの試験から、質問して止まる条件、承認、読み取り、検証、待機の書き方とモデルごとの違いを整理した。[根拠と集計方法](prompt-writing-and-compliance-through-c325-r3-evidence.md)と[64条件・4,990件の実行別集計表](prompt-writing-and-compliance-through-c325-r3-runs.tsv)を併読できる。
+
 - [Free・C147・C276のStandard14縮小検討](standard14-free-c147-c276-case-reduction-assessment-r1.md): GPT-5.6以降の34結果と16互換比較を分析。品質失敗とコスト方向を保存する10項目の日常比較案、全体評価を置き換えられない範囲を記録。
 
 - [C274を使うAstraの推論設定の推奨判定](candidate274-astra-reasoning-recommendation-r1.md): 5段階・計350件の品質、時間、トークン内訳と呼び出し履歴から通常設定lowを推奨。入力再送・待機・テスト選択のやり直し、maxの表記による減点を区別。
